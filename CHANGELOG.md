@@ -1,3 +1,18 @@
+## [1.1.45](https://github.com/Collektive/collektive-experiments-bootstrap/compare/1.1.44...1.1.45) (2026-12-03)
+
+### Dependency updates
+
+* **core-deps:** update dependency org.jetbrains.kotlin.jvm to v2.5.0 ([#788](https://github.com/Collektive/collektive-experiments-bootstrap/issues/788)) ([c10a1a3](https://github.com/Collektive/collektive-experiments-bootstrap/commit/c10a1a31a661dc18d1d763587f57a04035dba3e6))
+* **deps:** update node.js to 26.14 ([#789](https://github.com/Collektive/collektive-experiments-bootstrap/issues/789)) ([a0d84ea](https://github.com/Collektive/collektive-experiments-bootstrap/commit/a0d84eafb991e7359651fefa0cf522db1cdf4467))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#787](https://github.com/Collektive/collektive-experiments-bootstrap/issues/787)) ([2583d45](https://github.com/Collektive/collektive-experiments-bootstrap/commit/2583d4555f523bc8d56605462f305504d5939fbd))
+
+### General maintenance
+
+* **release:** update gradle.properties .env versions to 1.1.44 [skip ci] ([c687dba](https://github.com/Collektive/collektive-experiments-bootstrap/commit/c687dbae8e98143c338efc94b82bdf72964e0843))
+
 ## [1.1.44](https://github.com/Collektive/collektive-experiments-bootstrap/compare/1.1.43...1.1.44) (2026-11-28)
 
 ### Dependency updates
